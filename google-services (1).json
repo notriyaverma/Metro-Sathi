@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1067331867142",
+    "project_id": "metro-sathi-1709",
+    "storage_bucket": "metro-sathi-1709.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067331867142:android:9935028cf8a15cf7986987",
+        "android_client_info": {
+          "package_name": "com.metro.sathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrlxsWn-TGYzsCa82KPDrim12PWKujG4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
